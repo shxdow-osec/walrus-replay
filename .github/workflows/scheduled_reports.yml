@@ -39,17 +39,17 @@ jobs:
     env:
       RUSTC_BOOTSTRAP: 1
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/run_tarpaulin
 
   simtests:
     name: Run all simtests
     runs-on: ubuntu-ghcloud
     steps:
-      - uses: taiki-e/install-action@v2.42.14
+      - uses: taiki-e/install-action@v2.90.14
         with:
           tool: cargo-nextest
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./scripts/simtest/install.sh
       - run: cargo simtest --run-ignored all simtest
 
@@ -57,5 +57,5 @@ jobs:
     name: Check dependencies (including vulnerabilities)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: EmbarkStudios/cargo-deny-action@v1.6.3
+      - uses: actions/checkout@v7
+      - uses: EmbarkStudios/cargo-deny-action@v2.1.5

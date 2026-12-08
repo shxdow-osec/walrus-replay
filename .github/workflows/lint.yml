@@ -13,11 +13,11 @@ jobs:
       contents: read
       pull-requests: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Check PR title
-        uses: amannn/action-semantic-pull-request@v5.5.3
+        uses: amannn/action-semantic-pull-request@v6.1.4
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Check editorconfig
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: pip install editorconfig-checker=="2.7.3"
       - run: ec
 
@@ -33,14 +33,14 @@ jobs:
     runs-on: ubuntu-latest
     name: Check spelling
     steps:
-      - uses: actions/checkout@v4
-      - uses: crate-ci/typos@v1.23.6
+      - uses: actions/checkout@v7
+      - uses: crate-ci/typos@v1.53.0
 
   license-headers:
     runs-on: ubuntu-latest
     name: Check license headers
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: cargo install licensesnip@1.5.0
       - run: licensesnip check
 
@@ -55,6 +55,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Decide whether all needed jobs succeeded
-      uses: re-actors/alls-green@v1.2.2
+      uses: re-actors/alls-green@v1.3.0
       with:
         jobs: ${{ toJSON(needs) }}
