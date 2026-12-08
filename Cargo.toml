@@ -73,7 +73,7 @@ tracing = "0.1.40"
 tracing-opentelemetry = "0.24"
 tracing-subscriber = "0.3.18"
 typed-store = { git = "https://github.com/MystenLabs/sui", tag = "testnet-v1.31.1" }
-utoipa = { version = "4.2.3" }
+utoipa = { version = "6.0.0" }
 utoipa-redoc = { version = "4.0.0", features = ["axum"] }
 walrus-core = { path = "crates/walrus-core" }
 walrus-event = { path = "crates/walrus-event" }
