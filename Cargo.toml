@@ -15,7 +15,7 @@ axum = { version = "0.7.5", features = ["http2"] }
 base64 = "0.22.1"
 bcs = "0.1.6"
 clap = { version = "4.5.13", features = ["derive"] }
-colored = "2.1.0"
+colored = "3.1.1"
 criterion = "0.5.1"
 enum_dispatch = "0.3"
 fastcrypto = "0.1.8"
