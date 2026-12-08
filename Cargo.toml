@@ -16,7 +16,7 @@ base64 = "0.22.1"
 bcs = "0.1.6"
 clap = { version = "4.5.13", features = ["derive"] }
 colored = "2.1.0"
-criterion = "0.5.1"
+criterion = "0.8.2"
 enum_dispatch = "0.3"
 fastcrypto = "0.1.8"
 futures = "0.3.30"
